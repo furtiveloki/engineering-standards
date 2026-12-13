@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(**/.env)",
+      "Read(**/.env.*)",
+      "Read(**/*.pem)",
+      "Read(**/*.key)",
+      "Read(**/*.p12)",
+      "Read(**/*.pfx)",
+      "Edit(**/.env)",
+      "Edit(**/.env.*)"
+    ]
+  },
+  "extraKnownMarketplaces": {
+    "furtiveloki-plugins": {
+      "source": { "source": "github", "repo": "furtiveloki/claude-plugins" }
+    }
+  },
+  "enabledPlugins": {
+    "logi-actions-sdk@furtiveloki-plugins": true
+  }
+}

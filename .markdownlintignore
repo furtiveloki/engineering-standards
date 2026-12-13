@@ -2,3 +2,5 @@
 plugins/*/evals/*/**
 # Command prompts are instructions, not documents
 plugins/*/commands/**
+# A section pasted into CONTRIBUTING.md, so it starts at level 2
+plugins/engineering-standards/skills/setup-project/templates/contributing-ai.md
