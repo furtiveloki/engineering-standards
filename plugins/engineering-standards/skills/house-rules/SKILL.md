@@ -76,6 +76,14 @@ Follow the OWASP Top 10 and the NCSC secure development principles, and cite the
 - Helper code with no callers yet may be a deliberate toolkit: don't call it dead or delete it without asking.
 - Update docs, README and ADRs when behaviour or architecture changes.
 
+## Architecture decision records
+
+- Write an ADR only for a decision that is hard to reverse, or that was chosen over a real alternative (a merge strategy, a dependency, a storage format, a design kept despite a proposal to change it). Routine choices need none.
+- One page, in `docs/adr/NNNN-short-title.md`, numbered in order, from `setup-project/templates/adr-template.md`: context, options, decision, consequences.
+- Propose it with status Proposed, and agree it before marking it Accepted.
+- Never rewrite an accepted ADR. To change a decision, write a new ADR and mark the old one "Superseded by" it.
+- When a decision is recorded only in a memory, a chat or a commit message, suggest moving it into an ADR.
+
 ## Ask first
 
 Breaking changes, schema or API changes, deleting code, new dependencies, authentication, cryptography, data storage, new network calls, and permission or scope changes.

@@ -59,6 +59,7 @@ Instructions for AI coding assistants working in this repository (Claude Code, C
 | `README.md` | Features, setup or commands users see change |
 | `CHANGELOG.md` | Any user-visible change (under Unreleased) |
 | `AGENTS.md` | Commands, rules or layout change |
+| `docs/adr/` | A decision that is hard to reverse, or chosen over a real alternative, is made or changed (new ADR; never rewrite an accepted one) |
 
 ## CI
 

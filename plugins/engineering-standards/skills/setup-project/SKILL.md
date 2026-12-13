@@ -22,6 +22,7 @@ Otherwise do these in order. Confirm before installing anything.
    - `CLAUDE.md` containing only `@AGENTS.md`.
    - `.claude/settings.json` from `templates/settings.json`. Keep the `logi-actions-sdk` entries only for Logi Actions SDK plugins.
    - In `CONTRIBUTING.md` (create it if missing), an "AI assistants" section from `templates/contributing-ai.md`.
+   - `docs/adr/0000-template.md` from `templates/adr-template.md`, for decision records (see `house-rules`). Offer to turn decisions found only in memories or commit messages into the first ADRs.
    - The template enables `engineering-standards` for everyone who trusts the folder, so contributors get the same house rules, `task` loop and review agents.
 5. **CI.** For GitHub, workflows follow `house-rules`: SHA-pinned actions, top-level `permissions: contents: read`, wider scopes per job only.
 6. **Roadmap.** Propose a prioritised refactoring roadmap in small reviewable steps, highest risk and value first. Wait for approval before starting.
