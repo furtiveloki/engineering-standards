@@ -19,7 +19,7 @@ Otherwise do these in order. Confirm before installing anything.
    - A dependency vulnerability audit command, static analysis with warnings as errors, and `rumdl` with a `.markdownlint.json` (`{"MD013": false}`).
 4. **Steering files**, from `templates/` in this skill's folder:
    - `AGENTS.md` from `templates/AGENTS.md`. Fill every section from the codebase: exact commands with their side effects, conventions found, project facts. Keep the "Must follow" block as the template has it, adding project-specific rules below it. Add "Branch strategy" only for a fork with its own flow.
-   - `CLAUDE.md` containing only `@AGENTS.md`.
+   - `CLAUDE.md` from `templates/CLAUDE.md`: a heading, then `@AGENTS.md` (Claude Code loads the file through that import; the heading keeps rumdl's MD041 happy).
    - `.claude/settings.json` from `templates/settings.json`. Keep the `logi-actions-sdk` entries only for Logi Actions SDK plugins.
    - In `CONTRIBUTING.md` (create it if missing), an "AI assistants" section from `templates/contributing-ai.md`.
    - `docs/adr/0000-template.md` from `templates/adr-template.md`, for decision records (see `house-rules`). Offer to turn decisions found only in memories or commit messages into the first ADRs.
