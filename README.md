@@ -1,6 +1,6 @@
-# engineering-standards (private)
+# engineering-standards
 
-A private Claude Code plugin holding the engineering standards for furtiveloki projects as procedures. It sits beside the public [claude-plugins](https://github.com/furtiveloki/claude-plugins) repository.
+A Claude Code plugin holding the engineering standards used across furtiveloki projects, as skills and agents. It sits beside [claude-plugins](https://github.com/furtiveloki/claude-plugins), which holds the Logi Actions SDK plugin.
 
 ## Contents
 
@@ -16,11 +16,11 @@ A private Claude Code plugin holding the engineering standards for furtiveloki p
 
 ## Install
 
-Enable it in your **user** settings only. Never reference this marketplace from a repository's `.claude/settings.json`: the repository is private, so contributors couldn't install it, and the setting would reveal its name.
+Projects set up with `setup-project` offer it automatically: their `.claude/settings.json` lists this marketplace, and Claude Code offers to install it when you trust the folder. To install it yourself:
 
 ```text
 /plugin marketplace add furtiveloki/engineering-standards
-/plugin install engineering-standards@furtiveloki-private
+/plugin install engineering-standards@furtiveloki-standards
 ```
 
 ## Contributing
@@ -28,3 +28,7 @@ Enable it in your **user** settings only. Never reference this marketplace from 
 - Run `git config core.hooksPath .githooks` once after cloning.
 - Check changes with `claude plugin validate plugins/engineering-standards --strict` and `rumdl check .`.
 - Keep the "Must follow" block in `skills/setup-project/templates/AGENTS.md` in step with `house-rules`: repositories copy it, and `setup-project check` compares against it.
+
+## Licence
+
+[MIT](LICENSE).

@@ -1,6 +1,6 @@
 {
-  "name": "furtiveloki-private",
-  "description": "Private engineering standards for furtiveloki projects.",
+  "name": "furtiveloki-standards",
+  "description": "Engineering standards for furtiveloki projects, as Claude Code skills and agents.",
   "owner": {
     "name": "furtiveloki"
   },

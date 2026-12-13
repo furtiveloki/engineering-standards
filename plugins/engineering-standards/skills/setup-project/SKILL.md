@@ -20,9 +20,9 @@ Otherwise do these in order. Confirm before installing anything.
 4. **Steering files**, from `templates/` in this skill's folder:
    - `AGENTS.md` from `templates/AGENTS.md`. Fill every section from the codebase: exact commands with their side effects, conventions found, project facts. Keep the "Must follow" block as the template has it, adding project-specific rules below it. Add "Branch strategy" only for a fork with its own flow.
    - `CLAUDE.md` containing only `@AGENTS.md`.
-   - `.claude/settings.json` from `templates/settings.json`. Keep the `logi-actions-sdk` marketplace entries only for Logi Actions SDK plugins.
+   - `.claude/settings.json` from `templates/settings.json`. Keep the `logi-actions-sdk` entries only for Logi Actions SDK plugins.
    - In `CONTRIBUTING.md` (create it if missing), an "AI assistants" section from `templates/contributing-ai.md`.
-   - Never reference the private `furtiveloki-private` marketplace from a repository's settings: contributors can't install it.
+   - The template enables `engineering-standards` for everyone who trusts the folder, so contributors get the same house rules, `task` loop and review agents.
 5. **CI.** For GitHub, workflows follow `house-rules`: SHA-pinned actions, top-level `permissions: contents: read`, wider scopes per job only.
 6. **Roadmap.** Propose a prioritised refactoring roadmap in small reviewable steps, highest risk and value first. Wait for approval before starting.
 
