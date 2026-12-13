@@ -1,0 +1,4 @@
+# Eval case prompts and graders are test inputs, not documents
+plugins/*/evals/*/**
+# Command prompts are instructions, not documents
+plugins/*/commands/**

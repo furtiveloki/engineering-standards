@@ -1,0 +1,14 @@
+{
+  "name": "furtiveloki-private",
+  "description": "Private engineering standards for furtiveloki projects.",
+  "owner": {
+    "name": "furtiveloki"
+  },
+  "plugins": [
+    {
+      "name": "engineering-standards",
+      "source": "./plugins/engineering-standards",
+      "description": "Engineering standards as procedures: test-first tasks, refactoring, onboarding, project setup, house rules, docs-sync and PR checks."
+    }
+  ]
+}
