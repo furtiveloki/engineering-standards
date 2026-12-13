@@ -1,10 +1,10 @@
 {
   "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
   "name": "engineering-standards",
-  "version": "1.3.2",
+  "version": "1.3.3",
   "description": "Engineering standards as procedures: test-first tasks, refactoring, onboarding, project setup, house rules, docs-sync and PR checks.",
   "license": "MIT",
   "author": {
-    "name": "mrnil"
+    "name": "Furtive Loki"
   }
 }
