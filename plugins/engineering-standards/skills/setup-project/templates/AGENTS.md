@@ -24,6 +24,7 @@ Instructions for AI coding assistants working in this repository (Claude Code, C
 <!-- Shared by every project that uses this template. Keep this block as it is; add project rules in the next section. -->
 
 - **Commits:** Conventional Commits (`type(scope): description`; types feat, fix, refactor, test, docs, chore, build, ci; `!` for breaking changes), explaining why, not just what. One logical change per commit, with the build and tests green. The `commit-msg` hook checks the format.
+- **Where work goes:** people, and AI sessions a person is watching, commit to `main` (unless "Branch strategy" below says otherwise). Autonomous agents with no one reviewing each step work on a short-lived `agent/<topic>` branch (in its own worktree when local), open a PR and stop. They never merge their own PR or push to `main`.
 - **Tests first** for new logic and bug fixes: a failing test, then the code. Never delete or weaken a test to make it pass. Keep logic out of I/O, UI and framework code so it can be tested.
 - **Zero warnings:** the build, analysers and lint run with warnings as errors.
 - **Secrets:** never commit secrets, tokens, keys or personal data. The `pre-commit` hook runs gitleaks.

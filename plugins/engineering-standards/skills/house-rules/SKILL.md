@@ -16,9 +16,18 @@ A project's `AGENTS.md` wins where it says something different.
 
 ## Branching
 
-- Trunk-based: commit to `main`. No branches or worktrees unless agreed first.
-- A fork with its own branch strategy keeps it; its `AGENTS.md` describes it under "Branch strategy".
-- Committing is not pushing: each push needs its own go-ahead unless the project says otherwise.
+Where work goes depends on whether a person is reviewing it as it happens.
+
+- **A person is present** (they write the code, or watch a Claude session step by step and can stop it): trunk-based. Commit to `main`. No branches or worktrees unless agreed first.
+- **No one is reviewing each step** (background or cloud sessions, scheduled tasks, loops, the Claude GitHub app, subagents that edit code in parallel): isolate the work.
+  - Create a short-lived branch named `agent/<topic>` from the latest `main`. When working locally, use a separate git worktree, so the person's working copy is never touched.
+  - Commit there with the same rules as on `main`: small commits, tests green, Conventional Commits.
+  - Push the branch and open a PR that says what changed, why, the test evidence and what still needs a manual check. Then stop.
+  - Never merge your own PR, approve it, or push to `main`. A person reviews and merges, keeping history linear (squash or fast-forward).
+  - Delete the branch and worktree once the PR is merged or closed.
+- **Read-only agents** (reviewers, researchers, report writers) need no branch: they change nothing.
+- **A fork with its own branch strategy** keeps it; its `AGENTS.md` describes it under "Branch strategy", and agents follow that instead.
+- Committing is not pushing: each push to `main` needs its own go-ahead unless the project says otherwise.
 
 ## Markdown
 
