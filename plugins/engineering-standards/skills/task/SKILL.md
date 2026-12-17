@@ -36,8 +36,8 @@ Before saying it's done, run and report:
 
 - the full test suite;
 - lint, type checks and static analysis, warnings as errors;
-- the dependency audit;
-- the secret scan;
+- the dependency audit, if dependencies, lockfiles or package sources changed;
+- the secret scan, unless the `pre-commit` hook is active and ran on every commit in this task;
 - a review of the diff against the secure development rules in `house-rules`, citing the OWASP or NCSC item for any change in that area;
 - confirm that docs, README and ADRs went in with the changes that affected them (check this inline; run the `docs-sync` agent only when asked, or before a PR or release).
 
