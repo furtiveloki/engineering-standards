@@ -39,7 +39,7 @@ Before saying it's done, run and report:
 - the dependency audit;
 - the secret scan;
 - a review of the diff against the secure development rules in `house-rules`, citing the OWASP or NCSC item for any change in that area;
-- confirm that docs, README and ADRs went in with the changes that affected them (use the `docs-sync` agent if the project defines its doc rules).
+- confirm that docs, README and ADRs went in with the changes that affected them (check this inline; run the `docs-sync` agent only when asked, or before a PR or release).
 
 No unrelated changes. Nothing left uncommitted.
 
