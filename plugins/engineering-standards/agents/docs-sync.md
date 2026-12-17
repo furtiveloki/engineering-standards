@@ -1,6 +1,6 @@
 ---
 name: docs-sync
-description: Checks a diff (uncommitted changes, a branch or a commit range) for documentation the repository requires to change alongside the code, using the "Docs that must change with the code" table in its AGENTS.md, and reports exactly what is missing or stale, with paste-ready text. Use before committing or opening a PR. Read-only - it reports, it doesn't edit.
+description: Checks a diff (uncommitted changes, a branch or a commit range) for documentation the repository requires to change alongside the code, using the "Docs that must change with the code" table in its AGENTS.md, and reports exactly what is missing or stale, with paste-ready text. Use when asked to check docs, or before opening a PR or cutting a release; not on every task. Read-only - it reports, it doesn't edit.
 tools: Bash, Read, Grep, Glob
 ---
 
