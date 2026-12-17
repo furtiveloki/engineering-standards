@@ -12,7 +12,7 @@ A Claude Code plugin holding the engineering standards used across furtiveloki p
 | `setup-project` | Skill (invoked by name only) | Sets a repository up to the standards from `templates/`, or checks one with `check` |
 | `house-rules` | Skill | Commits, branching, Markdown, GitHub Actions, secure development, testing scope, ask-first list |
 | `docs-sync` | Agent (read-only) | Finds docs a diff should have changed, using the project's `AGENTS.md` table |
-| `pr-checker` | Agent (read-only) | Triages open PRs against the project's `AGENTS.md` rules |
+| `pr-checker` | Agent (read-only) | Triages open PRs against the project's `AGENTS.md` rules; a plugin hook limits its shell to read-only `gh` commands |
 
 ## Install
 
@@ -27,6 +27,7 @@ Projects set up with `setup-project` offer it automatically: their `.claude/sett
 
 - Run `git config core.hooksPath .githooks` once after cloning.
 - Check changes with `claude plugin validate plugins/engineering-standards --strict` and `rumdl check .`.
+- Test the hook with `bash plugins/engineering-standards/hooks/pr-checker-guard.test.sh`.
 - Keep the "Must follow" block in `skills/setup-project/templates/AGENTS.md` in step with `house-rules`: repositories copy it, and `setup-project check` compares against it.
 
 ## Licence
