@@ -53,7 +53,7 @@ Human PRs, against the rules from step 1:
 - Tests come with new logic; no test deleted or weakened.
 - Docs in the "must change" table are updated.
 - Changed `.md` files follow the Markdown rules.
-- Changed workflows: SHA-pinned actions, a top-level `permissions:` block defaulting to `contents: read`, wider scopes only per job.
+- Changed workflows: the GitHub Actions rule in `AGENTS.md`.
 - Security: input validation, no secrets or personal data in code, logs or errors.
 
 ## 4. Running the tests

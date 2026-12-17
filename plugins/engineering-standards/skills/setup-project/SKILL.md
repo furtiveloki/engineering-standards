@@ -24,7 +24,7 @@ Otherwise do these in order. Confirm before installing anything.
    - In `CONTRIBUTING.md` (create it if missing), an "AI assistants" section from `templates/contributing-ai.md`.
    - `docs/adr/0000-template.md` from `templates/adr-template.md`, for decision records (see `house-rules`). Offer to turn decisions found only in memories or commit messages into the first ADRs.
    - The template enables `engineering-standards` for everyone who trusts the folder, so contributors get the same house rules, `task` loop and review agents.
-5. **CI.** For GitHub, workflows follow `house-rules`: SHA-pinned actions, top-level `permissions: contents: read`, wider scopes per job only.
+5. **CI.** For GitHub, workflows follow the GitHub Actions section of `house-rules`.
 6. **Roadmap.** Propose a prioritised refactoring roadmap in small reviewable steps, highest risk and value first. Wait for approval before starting.
 
 Verify each change once (one build, one hook test). Don't repeat builds to collect extra detail; read the warnings from the first build output. Commit each step separately with Conventional Commits.

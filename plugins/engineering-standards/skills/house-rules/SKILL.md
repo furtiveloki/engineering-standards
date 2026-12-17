@@ -31,14 +31,7 @@ Where work goes depends on whether a person is reviewing it as it happens.
 
 ## Markdown
 
-Every Markdown file must pass `rumdl check .` (config `.markdownlint.json`, line length off). The rules that get hit:
-
-- A blank line before and after every heading, list and fenced code block (MD022, MD031, MD032).
-- No bare URLs: `[text](url)` or `<url>` (MD034).
-- Generic types such as `List<T>` in backticks in prose, or they read as HTML (MD033).
-- Ordered lists that increment: `1.`, `2.`, `3.` (MD029).
-- No trailing spaces, except exactly two for a deliberate line break (MD009).
-- One top-level heading, first (MD041); files ending in one newline (MD047).
+Every Markdown file must pass `rumdl check .` (config `.markdownlint.json`, line length off). Run it and fix what it reports.
 
 ## GitHub Actions
 
